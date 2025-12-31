@@ -1,4 +1,4 @@
-# BeyondChats Internship Assignment
+# BeyondChats
 
 This repository contains the complete solution for the BeyondChats Full Stack Web Developer Intern assignment.
 
@@ -230,5 +230,5 @@ Documentation: Completed
 
 ## Author
 
-Prince Agrawal  
-B.Tech CSE (3rd Year)
+Harsh Kabra  
+B.E. CSE (4th Year)
